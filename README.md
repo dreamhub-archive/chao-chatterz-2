@@ -18,7 +18,7 @@ Players place objects and tiles into the world directly — there is an in-game 
 | **Contents** | 20 source files · 1 map · 27 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/chao-chatterz-2
+https://atomixentertainment.org/chao-chatterz-2
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
